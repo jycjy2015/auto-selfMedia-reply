@@ -1,0 +1,36 @@
+﻿global:
+  timezone: "Asia/Shanghai"
+  locale: "zh-CN"
+  dry_run: true
+
+browser:
+  type: "chromium"
+  headless: false
+  slow_mo: 800
+  session_mode: "fake"
+  allow_real_browser: false
+  viewport:
+    width: 1440
+    height: 900
+  user_data_dir: "./browser_data"
+
+app:
+  output_dir: "./outputs/reviews"
+
+ai:
+  provider: "mock"
+  model: "gpt-4o-mini"
+  temperature: 0.7
+  max_tokens: 500
+  persona: "default"
+  persona_dir: "./config/personas"
+
+platforms:
+  zhihu:
+    enabled: true
+    base_url: "https://www.zhihu.com"
+    timeout: 30000
+  xiaohongshu:
+    enabled: true
+    base_url: "https://www.xiaohongshu.com"
+    timeout: 30000

@@ -1,0 +1,16 @@
+﻿# 运行时依赖
+playwright>=1.40.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# 调度与工具依赖
+APScheduler>=3.10.0
+colorama>=0.4.6
+structlog>=23.0.0
+tenacity>=8.2.0
+fake-useragent>=1.4.0
+cryptography>=41.0.0
+
+# 可选 SDK
+openai>=1.0.0
+anthropic>=0.18.0

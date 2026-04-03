@@ -1,0 +1,18 @@
+﻿keywords:
+  - platform: zhihu
+    categories:
+      - name: "AI"
+        enabled: true
+        priority: 1
+        words: ["人工智能", "ChatGPT", "AI 应用"]
+      - name: "编程"
+        enabled: true
+        priority: 2
+        words: ["Python", "前端", "后端"]
+
+  - platform: xiaohongshu
+    categories:
+      - name: "数码"
+        enabled: true
+        priority: 1
+        words: ["digital", "数码", "效率工具"]

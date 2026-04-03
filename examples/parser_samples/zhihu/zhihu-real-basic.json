@@ -1,0 +1,23 @@
+{
+  "name": "zhihu-real-basic",
+  "platform": "zhihu",
+  "snapshot": {
+    "url": "https://www.zhihu.com/search?type=content&q=Python",
+    "title": "知乎搜索结果",
+    "mode": "real",
+    "context_name": "zhihu-parser-debug",
+    "html": "<html><body><script id=\"js-initialData\" type=\"application/json\">{\"data\": {\"search\": [{\"id\": \"zh-real-1\", \"title\": \"Real zhihu title\", \"excerpt\": \"Real zhihu summary\", \"url\": \"https://www.zhihu.com/question/123456\", \"author\": {\"name\": \"zh_author\"}, \"voteup_count\": 12, \"comment_count\": 3}]}}</script></body></html>"
+  },
+  "expected": {
+    "count": 1,
+    "strategy": "real_snapshot",
+    "first_post_id": "zh-real-1",
+    "first_author": "zh_author"
+  },
+  "category": "basic",
+  "tags": [
+    "real",
+    "structured",
+    "zhihu"
+  ]
+}

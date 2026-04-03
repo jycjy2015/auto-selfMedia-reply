@@ -1,0 +1,24 @@
+{
+  "name": "xiaohongshu-initial-state",
+  "platform": "xiaohongshu",
+  "snapshot": {
+    "url": "https://www.xiaohongshu.com/search_result?keyword=digital",
+    "title": "小红书 initial state 样例",
+    "mode": "real",
+    "context_name": "xiaohongshu-parser-debug",
+    "html": "<html><body><script>window.__INITIAL_STATE__ = {\"notes\": [{\"noteId\": \"xhs-real-1\", \"displayTitle\": \"Real xhs title\", \"desc\": \"Real xhs summary\", \"url\": \"https://www.xiaohongshu.com/explore/xhs-real-1\", \"user\": {\"nickname\": \"xhs_author\"}, \"interaction\": {\"likedCount\": 23, \"commentCount\": 5}}]};</script></body></html>"
+  },
+  "expected": {
+    "count": 1,
+    "strategy": "real_snapshot",
+    "first_post_id": "xhs-real-1",
+    "first_author": "xhs_author"
+  },
+  "category": "initial_state",
+  "tags": [
+    "real",
+    "structured",
+    "initial_state",
+    "xiaohongshu"
+  ]
+}

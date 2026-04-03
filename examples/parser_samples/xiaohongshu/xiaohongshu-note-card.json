@@ -1,0 +1,24 @@
+{
+  "name": "xiaohongshu-note-card",
+  "platform": "xiaohongshu",
+  "snapshot": {
+    "url": "https://www.xiaohongshu.com/search_result?keyword=digital",
+    "title": "小红书 note_card 样例",
+    "mode": "real",
+    "context_name": "xiaohongshu-parser-debug",
+    "html": "<html><body><script type=\"application/json\">{\"data\": {\"items\": [{\"note_card\": {\"note_id\": \"xhs-note-card-1\", \"display_title\": \"Nested xhs title\", \"desc\": \"Nested xhs summary\", \"user\": {\"nick_name\": \"nested_xhs_author\"}, \"interact_info\": {\"liked_count\": 77, \"comment_count\": 12}, \"share_info\": {\"link\": \"https://www.xiaohongshu.com/explore/xhs-note-card-1\"}}}]}}</script></body></html>"
+  },
+  "expected": {
+    "count": 1,
+    "strategy": "real_snapshot",
+    "first_title": "Nested xhs title",
+    "first_author": "nested_xhs_author"
+  },
+  "category": "note_card",
+  "tags": [
+    "real",
+    "structured",
+    "note_card",
+    "xiaohongshu"
+  ]
+}

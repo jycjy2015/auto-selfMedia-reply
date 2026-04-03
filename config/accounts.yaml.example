@@ -1,0 +1,15 @@
+﻿accounts:
+  - platform: zhihu
+    name: "知乎账号1"
+    enabled: true
+    priority: 1
+    auth_type: "manual"
+    username: "你的手机号或邮箱"
+    password: "你的密码"
+
+  - platform: xiaohongshu
+    name: "小红书账号1"
+    enabled: true
+    priority: 1
+    auth_type: "manual"
+    phone: "你的手机号"

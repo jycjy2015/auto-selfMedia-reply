@@ -1,0 +1,24 @@
+{
+  "name": "zhihu-fallback-no-json",
+  "platform": "zhihu",
+  "snapshot": {
+    "url": "https://www.zhihu.com/search?type=content&q=Python",
+    "title": "知乎无结构化数据样例",
+    "mode": "real",
+    "context_name": "zhihu-parser-debug",
+    "html": "<html><body><div>no structured data</div></body></html>"
+  },
+  "expected": {
+    "count": 2,
+    "limit": 2,
+    "strategy": "fixtures_fallback",
+    "fallback_used": true,
+    "first_post_id": "zhihu-python-1"
+  },
+  "category": "fallback",
+  "tags": [
+    "fallback",
+    "fixture",
+    "zhihu"
+  ]
+}

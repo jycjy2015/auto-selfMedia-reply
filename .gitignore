@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 浏览器数据（包含登录状态，敏感！）
+browser_data/
+
+# 数据
+data/db/*.db
+data/cache/*
+data/export/*
+
+# 日志
+logs/
+*.log
+outputs/
+
+# 环境变量（敏感！）
+.env
+.env.local
+
+# 配置文件（可能包含敏感信息）
+config/settings.yaml
+config/accounts.yaml
+config/keywords.yaml
+config/personas/*.yaml
+!config/personas/default.yaml
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+tests/.tmp/
+.claude/
+
+# 编译
+*.pyc
+
+# 监控
+*.pid

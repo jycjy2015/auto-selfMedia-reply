@@ -1,0 +1,68 @@
+﻿"""知乎与小红书的 dry-run 示例数据。"""
+
+PLATFORM_FIXTURES = {
+    "zhihu": [
+        {
+            "post_id": "zhihu-python-1",
+            "title": "如何让 Python 回复工作流更稳定？",
+            "content": "我在把一个 Python 回复流程拆成平台层、AI 层和调度层，还有没有更清晰的设计思路？",
+            "author": "dev_zhou",
+            "likes": 128,
+            "comments": 36,
+            "url": "https://www.zhihu.com/question/zhihu-python-1",
+            "tags": ["Python", "自动化", "架构"],
+        },
+        {
+            "post_id": "zhihu-python-2",
+            "title": "Python 自动化项目应该怎样模块化？",
+            "content": "我的 Python 项目现在有配置、解析器、浏览器和 AI 模块，但我希望整体结构更清爽。",
+            "author": "backend_talk",
+            "likes": 64,
+            "comments": 18,
+            "url": "https://www.zhihu.com/question/zhihu-python-2",
+            "tags": ["Python", "工程化", "重构"],
+        },
+        {
+            "post_id": "zhihu-ai-3",
+            "title": "AI 回复系统里的 prompt 模块该怎么组织？",
+            "content": "我想在一个 AI 回复系统里统一管理 persona、语气规则和上下文规则，prompt 模块应该怎么拆？",
+            "author": "ai_notes",
+            "likes": 86,
+            "comments": 20,
+            "url": "https://www.zhihu.com/question/zhihu-ai-3",
+            "tags": ["AI", "Prompt", "工程化"],
+        },
+    ],
+    "xiaohongshu": [
+        {
+            "post_id": "xhs-digital-1",
+            "title": "选题、素材和发布流程怎么串起来？",
+            "content": "我想把选题、素材管理、文案生成和发布排期串成一个完整流程，有没有更顺的做法？",
+            "author": "digital_lab",
+            "likes": 230,
+            "comments": 52,
+            "url": "https://www.xiaohongshu.com/explore/xhs-digital-1",
+            "tags": ["数码", "digital", "内容", "工作流"],
+        },
+        {
+            "post_id": "xhs-digital-2",
+            "title": "2026 年做数码账号还值得吗？",
+            "content": "如果我现在重做一个数码号，应该优先做评测、教程，还是问答型内容？",
+            "author": "device_watch",
+            "likes": 142,
+            "comments": 27,
+            "url": "https://www.xiaohongshu.com/explore/xhs-digital-2",
+            "tags": ["数码", "digital", "账号", "定位"],
+        },
+        {
+            "post_id": "xhs-ai-3",
+            "title": "有 AI 参与时，怎么让文案更自然？",
+            "content": "我希望 AI 可以辅助写作，但整体表达仍然像真实个人分享，而不是机械生成。",
+            "author": "content_lab",
+            "likes": 175,
+            "comments": 41,
+            "url": "https://www.xiaohongshu.com/explore/xhs-ai-3",
+            "tags": ["AI", "文案", "小红书"],
+        },
+    ],
+}

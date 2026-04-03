@@ -1,0 +1,24 @@
+{
+  "name": "zhihu-next-data",
+  "platform": "zhihu",
+  "snapshot": {
+    "url": "https://www.zhihu.com/search?type=content&q=Python",
+    "title": "知乎 NEXT_DATA 样例",
+    "mode": "real",
+    "context_name": "zhihu-parser-debug",
+    "html": "<html><body><script>window.__NEXT_DATA__ = {\"props\": {\"pageProps\": {\"results\": [{\"id\": \"zh-next-1\", \"target\": {\"titleArea\": {\"text\": \"Nested zhihu title\"}, \"excerptArea\": {\"text\": \"Nested zhihu summary\"}, \"link\": {\"url\": \"https://www.zhihu.com/question/777\"}, \"author\": {\"name\": \"nested_author\"}, \"metrics\": {\"voteupCount\": 88, \"commentCount\": 6}}}]}}};</script></body></html>"
+  },
+  "expected": {
+    "count": 1,
+    "strategy": "real_snapshot",
+    "first_title": "Nested zhihu title",
+    "first_author": "nested_author"
+  },
+  "category": "next_data",
+  "tags": [
+    "real",
+    "structured",
+    "next_data",
+    "zhihu"
+  ]
+}
